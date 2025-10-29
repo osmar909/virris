@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffb6c1, #ff758c, #f56ca0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  transition: background 1s ease;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  padding: 30px 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  color: white;
+  transition: all 0.5s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+
+.yes {
+  background: #fff;
+  color: #e63946;
+  font-weight: bold;
+}
+
+.think {
+  background: #fff;
+  color: #f77f00;
+  font-weight: bold;
+}
+
+.dedication {
+  background: #ff66b2;
+  color: white;
+}
+
+.contact {
+  background: #ffa600;
+  color: white;
+}
+
+.video {
+  background: #ff3b6a;
+  color: white;
+}
+
+/* 📱 Responsive para móviles */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  button {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  .card {
+    padding: 25px 15px;
+  }
+}
